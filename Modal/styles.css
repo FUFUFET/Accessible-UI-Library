@@ -1,0 +1,197 @@
+body {
+  background-color: aliceblue;
+  margin: 0;
+  padding: 0;
+}
+main {
+  display: grid;
+  place-items: center;
+
+  font-size: large;
+}
+.native,
+.aria {
+  width: 70%;
+}
+
+dialog {
+  width: 30%;
+}
+
+[inert] {
+  opacity: 0.5;
+  pointer-events: none;
+}
+.dialogH {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* .non-txt-close-btn {
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+}
+
+.non-txt-close-btn::before,
+.non-txt-close-btn::after {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 2px;
+  background-color: black;
+  top: 11px;
+  left: 3px;
+} */
+
+button {
+  min-height: 44px;
+  background-color: #000;
+  border: #000;
+  font-size: 1rem;
+  color: #fff;
+}
+.non-txt-close-btn {
+  width: 44px;
+  /* height: 44px; */
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+}
+
+.non-txt-close-btn::before,
+.non-txt-close-btn::after {
+  content: "";
+  position: absolute;
+  width: 30px;
+  height: 3px;
+  background-color: black;
+  top: 50%;
+  left: 50%;
+}
+
+.non-txt-close-btn::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.non-txt-close-btn::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* div[role="dialog"] {
+
+
+  position: absolute;
+  top: 50%;
+
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 30%;
+  height: fit-content;
+  margin: auto;
+  border: solid;
+  padding: 1em;
+  background: white;
+  color: black;
+} */
+
+.dialog-backdrop:not([hidden]) {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background-color: rgb(0 0 0 / 50%);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+div[role="dialog"] {
+  width: 30%;
+  height: fit-content;
+  margin: auto;
+  border: solid;
+  padding: 1em;
+  background: white;
+  color: black;
+}
+
+/* Keyboard focus indicator */
+:is(
+  button,
+  a,
+  input,
+  select,
+  textarea,
+  summary,
+  [role="button"],
+  [role="link"],
+  [role="checkbox"],
+  [role="radio"],
+  [role="tab"],
+  [role="menuitem"]
+):focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Mouse hover */
+:is(
+  button,
+  a,
+  input,
+  select,
+  textarea,
+  summary,
+  [role="button"],
+  [role="link"],
+  [role="checkbox"],
+  [role="radio"],
+  [role="tab"],
+  [role="menuitem"]
+):hover {
+  cursor: pointer;
+  outline: 1px solid #2563eb;
+  outline-offset: -3px;
+  /* border-radius: 1rem; */
+}
+
+@media (max-width: 600px) {
+  .native,
+  .aria {
+    width: 90%;
+  }
+  dialog {
+    /* top: 10rem; */
+    width: 60%;
+  }
+
+  div[role="dialog"] {
+    top: 10rem;
+    width: 60%;
+  }
+
+  h1,
+  h3 {
+    margin: 0.1rem;
+  }
+}

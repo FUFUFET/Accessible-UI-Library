@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+    <title>Navigation menu</title>
+  </head>
+  <body>
+    <main>
+      <h1>Navigation menu</h1>
+
+      <nav class="mainNav">
+        <button class="mobile-nav-btn" aria-controls="topC">Navigation</button>
+        <ul class="top-container" id="topC">
+          <!-- Products -->
+          <li class="top-l">
+            <a href="/products" id="prod">Products</a>
+
+            <ul id="products-menu" class="submenu">
+              <li class="submenu-li">
+                <a href="/products/product-a">Product A</a>
+              </li>
+
+              <li class="submenu-more">
+                <div class="submenu-more-header">
+                  <a href="/products/product-b" id="prodB">Product B</a>
+
+                  <!-- <button
+                    type="button"
+                    aria-controls="product-b-menu"
+                    aria-labelledby="prodB"
+                  >
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="15 15 20 20"
+                      xmlns="http://www.w3.org/2000/svg"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M25 32.4l-9.7-9.7 1.4-1.4 8.3 8.3 8.3-8.3 1.4 1.4z"
+                      />
+                    </svg>
+                  </button> -->
+                </div>
+
+                <ul id="product-b-menu" class="submenu2">
+                  <li class="submenu-li2">
+                    <a href="/products/product-b/feature-1">Feature 1</a>
+                  </li>
+
+                  <li class="submenu-li2">
+                    <a href="/products/product-b/feature-2">Feature 2</a>
+                  </li>
+
+                  <li class="submenu-li2">
+                    <a href="/products/product-b/feature-3">Feature 3</a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="submenu-li">
+                <a href="/products/product-c">Product C</a>
+              </li>
+
+              <li class="submenu-li">
+                <a href="/products/product-d">Product D</a>
+              </li>
+              <li class="submenu-li">
+                <a href="/products/product-e">Product E</a>
+              </li>
+              <li class="submenu-li">
+                <a href="/products/product-f">Product F</a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="top-l">
+            <a href="/solutions">Solutions</a>
+
+            <!-- Resources -->
+          </li>
+
+          <li class="top-l">
+            <a href="/resources">Resources</a>
+          </li>
+
+          <!-- About Us -->
+          <li class="top-l">
+            <a href="/about">About us</a>
+          </li>
+        </ul>
+      </nav>
+
+      <p>
+        This responsive navigation component prioritizes native HTML elements
+        over unnecessary ARIA, using semantic structures such as
+        <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, and nested lists
+        to provide meaningful context and relationships for assistive
+        technologies. It implements focus-out handling to automatically close
+        expanded submenus when keyboard focus moves outside the navigation,
+        helping prevent interactive elements from remaining visible or obscured
+        in unexpected positions and keeping the interface predictable. For the
+        mobile navigation toggle, a visible text label, "Navigation," is used
+        instead of relying solely on a hamburger icon. This provides a clear,
+        descriptive control name for both sighted users and screen reader users.
+        Rather than dynamically changing the button's accessible name to include
+        state descriptions such as "Open" or "Close," the component uses
+        <code>aria-expanded</code> to communicate whether the navigation is
+        expanded or collapsed, keeping the accessible name consistent while
+        allowing assistive technologies to announce the changing state.
+      </p>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>

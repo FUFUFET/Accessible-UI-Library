@@ -1,0 +1,132 @@
+body {
+  margin: 1rem 2rem;
+  font-size: large;
+  background-color: aliceblue;
+}
+header,
+main {
+  display: grid;
+  place-items: center;
+}
+
+h1 {
+  display: flex;
+  justify-self: center;
+}
+div {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  overflow: hidden;
+  background: #fff;
+
+  box-shadow:
+    0 1px 3px rgb(0 0 0 / 0.05),
+    0 8px 24px rgb(0 0 0 / 0.08);
+}
+h2 {
+  margin: 0;
+}
+h2 button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 100%;
+  min-height: 4rem;
+  padding: 1rem 1.25rem;
+
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: left;
+
+  color: #1f2937;
+  background: #fff;
+
+  border: none;
+  border-top: 1px solid #e5e7eb;
+
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+/* p {
+  margin: 1rem;
+} */
+.p-panel {
+  margin: 0;
+  padding: 1.5rem;
+
+  /* line-height: 1.7; */
+  color: #475569;
+
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+}
+
+h2 button:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: -3px;
+  border-radius: 1rem;
+  /* position: relative;
+  z-index: 1; */
+}
+h2 button:hover {
+  cursor: pointer;
+  outline: 3px solid #2563eb;
+  outline-offset: -3px;
+  border-radius: 1rem;
+}
+/* p {
+    width: inherit;
+  } */
+
+.arrow-down {
+  width: 0;
+  height: 0;
+  margin: 0.2rem;
+  border-left: 1rem solid transparent;
+  border-right: 1rem solid transparent;
+  border-top: 1rem solid #000;
+  transition: transform 0.5s ease;
+}
+
+.desc {
+  width: 70%;
+}
+h2 button[aria-expanded="true"] {
+  color: darkblue;
+}
+h2 button[aria-expanded="true"] .arrow-down {
+  transform: rotate(180deg);
+}
+@media (max-width: 499px) {
+  body {
+    margin: 0.5rem 1rem;
+  }
+  h1 {
+    margin: 0 auto;
+  }
+  div {
+    width: 90%;
+    /* display: flex;
+    justify-self: center;
+    flex-direction: column; */
+  }
+  .desc {
+    width: 90%;
+  }
+  h2 button {
+    /* display: flex;
+    justify-content: space-between;
+    align-items: center; */
+
+    padding: 1rem;
+    font-size: 1rem;
+  }
+}

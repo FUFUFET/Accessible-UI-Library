@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Document</title>
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>Error messages</h1>
+      <h2>Native Form Validation with Inline Errors</h2>
+      <p>
+        Uses native HTML validation attributes such as required, type="email",
+        and pattern, with JavaScript-powered inline error messages and focus
+        management.
+      </p>
+      <form novalidate>
+        <fieldset>
+          <legend>Your information</legend>
+          <div id="login-error" tabindex="-1"></div>
+
+          <p>Fields marked with an asterisk (*) are required.</p>
+          <div class="fieldContainer">
+            <span id="fn-error" class="errorMessage"></span>
+            <label
+              ><span>*</span>First name
+
+              <input
+                type="text"
+                size="30"
+                autocomplete="given-name"
+                name="FirstName"
+                aria-describedby="fn-error"
+                required
+              />
+            </label>
+          </div>
+          <div class="fieldContainer">
+            <span id="gn-error" class="errorMessage"></span>
+            <label
+              ><span>*</span>Last name
+
+              <input
+                type="text"
+                size="30"
+                autocomplete="family-name"
+                name="FamilyName"
+                aria-describedby="gn-error"
+                required
+              />
+            </label>
+          </div>
+          <div class="fieldContainer">
+            <span id="e-error" class="errorMessage"></span>
+            <label
+              ><span>*</span>Email address
+
+              <input
+                type="email"
+                size="30"
+                autocomplete="email"
+                name="email"
+                aria-describedby="e-error"
+                required
+              />
+            </label>
+          </div>
+          <div class="fieldContainer">
+            <span id="p-error" class="errorMessage"></span>
+            <label
+              >Phone number
+
+              <input
+                type="tel"
+                size="30"
+                name="phone"
+                inputmode="numeric"
+                pattern="[\d\s\(\)+\-]+"
+                autocomplete="tel"
+              />
+            </label>
+          </div>
+          <button type="submit" id="logInBTN">Submit</button>
+        </fieldset>
+      </form>
+      <h3>Features</h3>
+      <ul>
+        <li>Native HTML constraint validation</li>
+        <li>Inline presentation of native validation messages</li>
+        <li>Focus management to the first invalid field</li>
+        <li>Error associations using <code>aria-describedby</code></li>
+      </ul>
+      <h2>Error Summary</h2>
+      <p>
+        Displays a page-level error summary after form submission, listing all
+        validation errors as links to their associated fields, with focus
+        management to help users quickly identify and correct issues.
+      </p>
+
+      <form novalidate>
+        <fieldset>
+          <legend>Contact Preferences</legend>
+
+          <!-- Radio group -->
+          <fieldset>
+            <legend>Preferred contact method (required)</legend>
+
+            <div class="fieldContainer2">
+              <label for="contact-email">
+                <input
+                  type="radio"
+                  id="contact-email"
+                  name="contact-method"
+                  value="email"
+                />
+                Email</label
+              >
+            </div>
+
+            <div class="fieldContainer2">
+              <label for="contact-phone">
+                <input
+                  type="radio"
+                  id="contact-phone"
+                  name="contact-method"
+                  value="phone"
+                />
+                Phone</label
+              >
+            </div>
+
+            <div class="fieldContainer2">
+              <label for="contact-text">
+                <input
+                  type="radio"
+                  id="contact-text"
+                  name="contact-method"
+                  value="text"
+                />
+                Text message</label
+              >
+            </div>
+          </fieldset>
+
+          <!-- Checkbox group -->
+          <fieldset>
+            <legend>Topics of interest (required)</legend>
+
+            <div class="fieldContainer2">
+              <label for="topic-news">
+                <input
+                  type="checkbox"
+                  id="topic-news"
+                  name="topics"
+                  value="news"
+                />
+                News and updates</label
+              >
+            </div>
+
+            <div class="fieldContainer2">
+              <label for="topic-events">
+                <input
+                  type="checkbox"
+                  id="topic-events"
+                  name="topics"
+                  value="events"
+                />
+                Events</label
+              >
+            </div>
+
+            <div class="fieldContainer2">
+              <label for="topic-offers">
+                <input
+                  type="checkbox"
+                  id="topic-offers"
+                  name="topics"
+                  value="offers"
+                />
+                Special offers</label
+              >
+            </div>
+          </fieldset>
+
+          <!-- Select dropdown -->
+
+          <div class="fieldContainer3">
+            <label>
+              <span>Communication frequency (required)</span>
+
+              <select id="frequency" name="frequency">
+                <option value="">Select a frequency</option>
+                <option value="weekly">Weekly</option>
+                <option value="monthly">Monthly</option>
+                <option value="quarterly">Quarterly</option>
+              </select>
+            </label>
+          </div>
+          <button type="submit">Submit preferences</button>
+        </fieldset>
+      </form>
+      <h3>Features</h3>
+      <ul>
+        <li>Page-level error summary displayed at the top of the form.</li>
+        <li>
+          Error summary heading receives programmatic focus after unsuccessful
+          submission.
+        </li>
+        <li>
+          No unnecessary live-region announcements; focus management
+          communicates submission errors.
+        </li>
+        <li>Custom group-level validation for radio buttons and checkboxes.</li>
+        <li>
+          Legend text is dynamically updated to include validation error
+          information when a group validation error occurs.
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modal Dialogs</title>
+    <script defer src="index.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Modal Dialogs</h1>
+      <section class="native">
+        <h2>Native html dialog</h2>
+        <p class="p1">
+          The native HTML <code>&lt;dialog&gt;</code> element is easy to
+          implement because it provides several built-in features, including the
+          <code>.showModal()</code> and <code>.close()</code> methods. The
+          browser automatically manages initial focus and generally returns
+          focus to the element that triggered the dialog when it closes. When
+          the modal dialog is open, all elements outside the dialog become
+          inert, preventing interaction without requiring additional
+          <code>aria-hidden</code> or <code>inert</code> attributes. Although
+          keyboard focus cannot move to interactive elements in the background,
+          it may still reach browser controls, such as the address bar or
+          toolbar. Authors can implement a custom focus trap if they
+          specifically want keyboard focus to cycle continuously within the
+          dialog.
+        </p>
+        <dialog>
+          <div class="dialogH">
+            <h3>Ipsum Lorem</h3>
+          </div>
+          <p>
+            Demonstrates a modal dialog using the native HTML dialog element.
+          </p>
+        </dialog>
+      </section>
+      <section class="aria">
+        <h2>Custom ARIA Modal Dialog</h2>
+        <p class="p2">
+          Unlike the native HTML <code>&lt;dialog&gt;</code> element, a custom
+          ARIA modal dialog requires significantly more work to implement.
+          Unlike the native HTML <code>&lt;dialog&gt;</code> element, a custom
+          ARIA modal dialog requires significantly more work to implement.
+          Authors must manually manage keyboard focus, including initial focus
+          placement, focus trapping, and returning focus to the triggering
+          element when the dialog closes. Although
+          <code>aria-modal="true"</code> communicates the modal state to
+          assistive technologies, it does not automatically prevent interaction
+          with background elements. A CSS backdrop can be used to visually
+          obscure the background and block mouse interactions, while JavaScript
+          is needed to manage keyboard focus. Additionally, authors must
+          manually implement the dialog's positioning and opening and closing
+          behavior. For these reasons, the native HTML
+          <code>&lt;dialog&gt;</code> element is generally a better choice
+          because it provides much of this functionality automatically.
+        </p>
+        <div class="dialog-backdrop">
+          <div id="ariaDialog">
+            <div class="dialogH">
+              <h3>Ipsum Lorem</h3>
+            </div>
+            <p>
+              Demonstrates a custom modal dialog using ARIA attributes and
+              JavaScript.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

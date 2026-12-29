@@ -1,0 +1,72 @@
+body {
+  background-color: aliceblue;
+}
+
+main {
+  display: grid;
+  place-items: center;
+  font-size: large;
+
+  margin: 0 6rem;
+}
+fieldset {
+  margin: 1rem;
+}
+legend {
+  display: grid;
+}
+
+label {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+
+  align-items: center;
+  margin: 0.1rem 0rem;
+}
+input {
+  margin-left: 0.2rem;
+}
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus,
+summary:focus,
+[tabindex]:not([tabindex="-1"]):focus,
+audio[controls]:focus,
+video[controls]:focus {
+  outline: 2px solid #2563eb;
+}
+.fieldContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.fieldContainer2 {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.fieldContainer3 {
+  display: flex;
+  flex-direction: column;
+}
+.errorMessage {
+  margin-left: auto;
+  margin-top: 0.5rem;
+  color: darkred;
+}
+
+button[type="submit"] {
+  margin-top: 1rem;
+  display: flex;
+  justify-self: end;
+}
+
+@media screen and (max-width: 499px) {
+  main {
+    margin: 0 1rem;
+    font-size: medium;
+  }
+}

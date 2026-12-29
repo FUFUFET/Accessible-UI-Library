@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toggle button</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>
+        Toggle button (<code>&lt;button&gt;</code> with
+        <code>aria-pressed</code>)
+      </h1>
+      <p>
+        The state of a toggle button should be communicated through the
+        <code>aria-pressed</code> attribute rather than through its accessible
+        name or an ARIA live region. Avoid communicating the same state through
+        multiple methods, as this can result in redundant or confusing screen
+        reader announcements. The accessible name should remain consistent
+        regardless of whether the button is pressed or not. This pattern is
+        appropriate when the button directly controls a UI or application state.
+        If the user's selection needs to be submitted as part of a form, use a
+        native checkbox or, when appropriate, a switch built with a checkbox
+        input and <code>role="switch"</code>.
+      </p>
+      <h2>Example</h2>
+      <button type="button" class="star-btn" aria-pressed="false">
+        <span class="star-icon" aria-hidden="true"></span>
+        <span class="sr-only">Like</span>
+      </button>
+      <button type="button" class="star-btn" aria-pressed="false">
+        <span class="star-icon" aria-hidden="true"></span>
+        <span class="sr-only">Like</span>
+      </button>
+      <button type="button" class="star-btn" aria-pressed="false">
+        <span class="star-icon" aria-hidden="true"></span>
+        <span class="sr-only">Like</span>
+      </button>
+      <button type="button" class="star-btn" aria-pressed="false">
+        <span class="star-icon" aria-hidden="true"></span>
+        <span class="sr-only">Like</span>
+      </button>
+    </main>
+  </body>
+</html>
