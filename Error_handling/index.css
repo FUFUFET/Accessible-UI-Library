@@ -40,7 +40,7 @@ textarea {
 input,
 select {
   margin-left: 0.2rem;
-  padding: 0.3em;
+  padding: 0.5em;
 }
 
 input:is([type="radio"], [type="checkbox"]) {
