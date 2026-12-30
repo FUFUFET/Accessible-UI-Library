@@ -1,3 +1,10 @@
+/* Global */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
   background-color: aliceblue;
   font-size: large;
@@ -6,82 +13,110 @@ body {
 main {
   display: grid;
   place-items: center;
-
-  margin: 0 6rem;
+  min-width: 0;
 }
+
+/* Form elements */
 fieldset {
   margin: 1rem;
-}
-legend {
-  display: grid;
+  min-width: 0;
+  max-width: 100%;
 }
 
 label {
   display: flex;
-  flex-direction: row;
+  flex-wrap: wrap;
   justify-content: flex-end;
-
   align-items: center;
-  margin: 0.1rem 0rem;
+  margin-block: 0.1rem;
 }
+
+input,
+select,
+textarea {
+  max-width: 100%;
+}
+
 input,
 select {
   margin-left: 0.2rem;
   padding: 0.3em;
 }
 
-input[type="radio"],
-input[type="checkbox"] {
+input:is([type="radio"], [type="checkbox"]) {
   inline-size: 24px;
   block-size: 24px;
 }
 
-.help-text {
-  margin: 0;
-  margin-left: auto;
-  font-size: medium;
-}
-a:focus,
-button:focus,
-input:focus,
-select:focus,
-textarea:focus,
-summary:focus,
-[tabindex]:not([tabindex="-1"]):focus,
-audio[controls]:focus,
-video[controls]:focus {
-  outline: 2px solid #2563eb;
-}
-.fieldContainer {
+/* Field containers */
+.fieldContainer,
+.fieldContainer3 {
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .fieldContainer2 {
   display: flex;
-  justify-content: flex-start;
+  flex-wrap: wrap;
+  min-width: 0;
 }
 
-.fieldContainer3 {
-  display: flex;
-  flex-direction: column;
-}
+/* Messages */
+.help-text,
 .errorMessage {
   margin-left: auto;
+}
+
+.help-text {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: medium;
+}
+
+.errorMessage {
   margin-top: 0.5rem;
+  margin-bottom: 0;
   color: darkred;
 }
 
+/* Focus indicators */
+:is(
+  a,
+  button,
+  input,
+  select,
+  textarea,
+  summary,
+  [tabindex]:not([tabindex="-1"]),
+  audio[controls],
+  video[controls]
+):focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Submit button */
 button[type="submit"] {
-  margin-top: 1rem;
   display: flex;
   justify-self: end;
+  margin-top: 1rem;
   padding: 0.3em;
 }
 
-@media screen and (max-width: 499px) {
+/* Responsive */
+@media (max-width: 499px) {
   main {
-    margin: 0 1rem;
     font-size: medium;
+  }
+
+  form {
+    width: fit-content;
+  }
+
+  fieldset,
+  p,
+  ul {
+    margin: 0.2rem;
   }
 }
