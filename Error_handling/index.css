@@ -40,7 +40,7 @@ textarea {
 input,
 select {
   margin-left: 0.2rem;
-  padding: 0.5em;
+  padding: 0.7em 0;
 }
 
 input:is([type="radio"], [type="checkbox"]) {
@@ -101,11 +101,14 @@ button[type="submit"] {
   display: flex;
   justify-self: end;
   margin-top: 1rem;
-  padding: 0.3em;
+  padding: 0.5em 0.3em;
 }
 
 /* Responsive */
 @media (max-width: 499px) {
+  h2 {
+    width: fit-content;
+  }
   main {
     font-size: medium;
   }
