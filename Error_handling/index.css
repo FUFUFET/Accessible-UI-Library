@@ -1,11 +1,11 @@
 body {
   background-color: aliceblue;
+  font-size: large;
 }
 
 main {
   display: grid;
   place-items: center;
-  font-size: large;
 
   margin: 0 6rem;
 }
@@ -26,6 +26,12 @@ label {
 }
 input {
   margin-left: 0.2rem;
+}
+
+.help-text {
+  margin: 0;
+  margin-left: auto;
+  font-size: medium;
 }
 a:focus,
 button:focus,
