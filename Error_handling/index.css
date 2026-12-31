@@ -105,7 +105,7 @@ button[type="submit"] {
   padding: 1em 0.3em;
   background-color: #fff;
   color: #000;
-  border: #1a1a1a 1px solid;
+  border: 1px solid #767676;
 }
 
 /* Responsive */
