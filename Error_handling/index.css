@@ -8,6 +8,7 @@
 body {
   background-color: aliceblue;
   font-size: large;
+  margin: 0;
 }
 
 main {
@@ -39,13 +40,13 @@ textarea {
 
 input,
 select {
-  margin-left: 0.2rem;
-  padding: 0.7em 0.1em;
+  /* margin-left: 0.2rem; */
+  padding: 1em 0.3em;
 }
 
 input:is([type="radio"], [type="checkbox"]) {
-  inline-size: 24px;
-  block-size: 24px;
+  inline-size: 2rem;
+  block-size: 2rem;
 }
 
 /* Field containers */
@@ -93,7 +94,7 @@ input:is([type="radio"], [type="checkbox"]) {
   video[controls]
 ):focus {
   outline: 2px solid #2563eb;
-  outline-offset: 2px;
+  outline-offset: 1px;
 }
 
 /* Submit button */
@@ -101,16 +102,16 @@ button[type="submit"] {
   display: flex;
   justify-self: end;
   margin-top: 1rem;
-  padding: 0.5em 0.3em;
+  padding: 1em 0.3em;
+  background-color: #fff;
+  color: #000;
+  border: #1a1a1a 1px solid;
 }
 
 /* Responsive */
 @media (max-width: 499px) {
   h2 {
     width: fit-content;
-  }
-  main {
-    font-size: medium;
   }
 
   form {
