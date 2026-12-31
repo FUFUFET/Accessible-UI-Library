@@ -166,7 +166,7 @@ function showError2() {
 
       errorList.appendChild(listItem);
 
-      const mError = document.createElement("span");
+      const mError = document.createElement("p");
 
       contactMethod[0].setAttribute("aria-invalid", "true");
 
@@ -187,7 +187,7 @@ function showError2() {
 
       errorList.appendChild(listItem);
 
-      const tError = document.createElement("span");
+      const tError = document.createElement("p");
 
       topics[0].setAttribute("aria-invalid", "true");
 
@@ -208,13 +208,14 @@ function showError2() {
 
       errorList.appendChild(listItem);
 
-      const fError = document.createElement("span");
+      const fError = document.createElement("p");
       fError.id = "frequency-E";
+      frequency.setAttribute("aria-describedby", fError.id);
 
       frequency.setAttribute("aria-invalid", "true");
       fError.classList = "errorMessage";
       fError.textContent = "Please select a preferred frequency.";
-      lastLabel.before(fError);
+      lastLabel.after(fError);
     }
 
     errorHeading.tabIndex = -1;

@@ -28,7 +28,7 @@
 
           <p>Fields marked with an asterisk (*) are required.</p>
           <div class="fieldContainer">
-            <span id="fn-error" class="errorMessage"></span>
+            <!-- <span id="fn-error" class="errorMessage"></span> -->
             <label
               ><span>*</span>First name
 
@@ -41,9 +41,10 @@
                 required
               />
             </label>
+            <span id="fn-error" class="errorMessage"></span>
           </div>
           <div class="fieldContainer">
-            <span id="gn-error" class="errorMessage"></span>
+            <!-- <span id="gn-error" class="errorMessage"></span> -->
             <label
               ><span>*</span>Last name
 
@@ -56,9 +57,13 @@
                 required
               />
             </label>
+            <span id="gn-error" class="errorMessage"></span>
           </div>
           <div class="fieldContainer">
-            <span id="e-error" class="errorMessage"></span>
+            <!-- <span id="e-error" class="errorMessage"></span> -->
+            <p id="email-help" class="help-text">
+              Enter a valid email address, such as name@example.com.
+            </p>
             <label
               ><span>*</span>Email address
 
@@ -71,12 +76,13 @@
                 required
               />
             </label>
-            <p id="email-help" class="help-text">
-              Enter a valid email address, such as name@example.com.
-            </p>
+            <span id="e-error" class="errorMessage"></span>
           </div>
           <div class="fieldContainer">
-            <span id="p-error" class="errorMessage"></span>
+            <!-- <span id="p-error" class="errorMessage"></span> -->
+            <p id="phone-help" class="help-text">
+              Enter a 10-digit phone number, with or without hyphens.
+            </p>
             <label
               >Phone number
 
@@ -90,9 +96,7 @@
                 aria-describedby="p-error phone-help"
               />
             </label>
-            <p id="phone-help" class="help-text">
-              Enter a 10-digit phone number, with or without hyphens.
-            </p>
+            <span id="p-error" class="errorMessage"></span>
           </div>
           <button type="submit" id="logInBTN">Submit</button>
         </fieldset>

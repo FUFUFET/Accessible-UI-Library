@@ -55,6 +55,7 @@ input:is([type="radio"], [type="checkbox"]) {
   display: flex;
   flex-direction: column;
   min-width: 0;
+  margin: 1rem 0;
 }
 
 .fieldContainer2 {
@@ -76,8 +77,8 @@ input:is([type="radio"], [type="checkbox"]) {
 }
 
 .errorMessage {
-  margin-top: 0.5rem;
-  margin-bottom: 0;
+  margin-top: 0.1rem;
+  margin-bottom: 0.5rem;
   color: darkred;
 }
 
@@ -127,5 +128,9 @@ button[type="submit"] {
 
   label {
     justify-content: unset;
+  }
+
+  .errorMessage {
+    margin-left: 0;
   }
 }
