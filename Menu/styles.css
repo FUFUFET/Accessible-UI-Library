@@ -311,15 +311,15 @@ p {
   }
 
   button {
-    width: 1.5rem;
-    height: 1.5rem;
+    width: 2rem;
+    height: 2rem;
   }
 
   .top-l {
     width: 100%;
     flex-wrap: wrap;
-    padding: 0.2rem;
-    border-bottom: 1px solid #ddd;
+    padding: 0.5rem 0.2rem;
+    border-bottom: 1px solid gray;
     justify-content: space-between;
   }
 
@@ -337,20 +337,20 @@ p {
     flex-direction: column;
     gap: 1rem;
   }
-
+  .submenu-li,
+  .submenu-more {
+    border-bottom: 1px solid gray;
+  }
   .submenu2 {
     position: static;
     width: 80%;
     align-self: center;
     flex-direction: column;
     border-radius: 0.5rem;
-    margin-top: 0.5rem;
   }
 
   .submenu-more:has(.submenu-more-header > button[aria-expanded="true"])
     > .submenu2 {
-    display: flex;
-    /* flex-direction: column; */
     padding-left: 0.3rem;
     padding-right: 0.3rem;
   }
@@ -358,13 +358,17 @@ p {
   .submenu-li2 {
     display: grid;
     place-items: center;
+    margin: 0.2rem;
+    border-bottom: 1px solid gray;
   }
 
   .submenu-more,
   .submenu-more-header,
-  .submenu-li,
-  .submenu-li2 {
+  .submenu-li {
     width: 100%;
+  }
+  .submenu-more-header {
+    margin: 0.3rem 0;
   }
   .submenu-li2 a {
     padding: 0.2rem;
@@ -376,7 +380,7 @@ p {
     width: 80%;
   }
   .top-container {
-    width: 80%;
+    width: 60%;
   }
 
   p {
