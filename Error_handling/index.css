@@ -29,7 +29,6 @@ label {
   flex-wrap: wrap;
   justify-content: flex-end;
   align-items: center;
-  margin-block: 0.1rem;
 }
 
 input,
@@ -41,7 +40,8 @@ textarea {
 input,
 select {
   /* margin-left: 0.2rem; */
-  padding: 1em 0.3em;
+  padding: 0.5em 0.3em;
+  font-size: 1rem;
 }
 
 input:is([type="radio"], [type="checkbox"]) {
@@ -106,6 +106,7 @@ button[type="submit"] {
   background-color: #fff;
   color: #000;
   border: 1px solid #767676;
+  font-size: 1rem;
 }
 
 /* Responsive */
@@ -122,5 +123,9 @@ button[type="submit"] {
   p,
   ul {
     margin: 0.2rem;
+  }
+
+  label {
+    justify-content: unset;
   }
 }
