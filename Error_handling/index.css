@@ -15,6 +15,8 @@ main {
   display: grid;
   place-items: center;
   min-width: 0;
+  width: 70%;
+  margin: 0 auto;
 }
 
 /* Form elements */
@@ -39,7 +41,7 @@ textarea {
 
 input,
 select {
-  /* margin-left: 0.2rem; */
+  margin-left: 0.2rem;
   padding: 0.5em 0.3em;
   font-size: 1rem;
 }
@@ -114,6 +116,9 @@ button[type="submit"] {
 @media (max-width: 499px) {
   h2 {
     width: fit-content;
+  }
+  main {
+    width: unset;
   }
 
   form {
