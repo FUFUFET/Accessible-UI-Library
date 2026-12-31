@@ -80,7 +80,7 @@ input:is([type="radio"], [type="checkbox"]) {
 
 .errorMessage {
   margin-top: 0.1rem;
-  margin-bottom: 0.5rem;
+ 
   color: darkred;
 }
 

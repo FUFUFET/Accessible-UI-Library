@@ -20,47 +20,47 @@ function showError() {
   if (!firstName.validity.valid) {
     fnError.textContent = firstName.validationMessage;
     firstName.setAttribute("aria-invalid", "true");
-    firstName.style.backgroundColor = "#ffbbbb";
-    firstName.style.borderColor = "#ffbbbb";
+    
+    firstName.style.border = '1px solid darkred';
   } else {
     fnError.textContent = "";
     firstName.setAttribute("aria-invalid", "false");
 
-    firstName.style.backgroundColor = "";
-    firstName.style.borderColor = "";
+    
+    firstName.style.border= "";
   }
 
   if (!familyName.validity.valid) {
     gnError.textContent = familyName.validationMessage;
     familyName.setAttribute("aria-invalid", "true");
-    familyName.style.backgroundColor = "#ffbbbb";
-    familyName.style.borderColor = "#ffbbbb";
+   
+    familyName.style.border = '1px solid darkred';
   } else {
     gnError.textContent = "";
     familyName.setAttribute("aria-invalid", "false");
-    familyName.style.backgroundColor = "";
+    
     familyName.style.borderColor = "";
   }
 
   if (!emailAddress.validity.valid) {
     emailError.textContent = emailAddress.validationMessage;
     emailAddress.setAttribute("aria-invalid", "true");
-    emailAddress.style.backgroundColor = "#ffbbbb";
-    emailAddress.style.borderColor = "#ffbbbb";
+    
+    emailAddress.style.border = '1px solid darkred';
   } else {
     emailError.textContent = "";
     emailAddress.setAttribute("aria-invalid", "false");
-    emailAddress.style.backgroundColor = "";
+    
     emailAddress.style.borderColor = "";
   }
 
   if (!phoneNumber.validity.valid) {
     phoneError.textContent = phoneNumber.validationMessage;
-    phoneNumber.style.backgroundColor = "#ffbbbb";
-    phoneNumber.style.borderColor = "#ffbbbb";
+    
+    phoneNumber.style.border = '1px solid darkred';
   } else {
     phoneError.textContent = "";
-    phoneNumber.style.backgroundColor = "";
+    
     phoneNumber.style.borderColor = "";
   }
 }
